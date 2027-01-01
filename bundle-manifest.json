@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0",
+  "minShellVersion": "1.0.0",
+  "files": [
+    {
+      "path": "apple-touch-icon.png",
+      "sha256": "61e040c7ff18be70be3cee034f343ec204f423428797932da0b82a143261bd02",
+      "size": 15739,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/apple-touch-icon.png"
+    },
+    {
+      "path": "assets/alhimma-logo.png",
+      "sha256": "2bfc8e8f7fb074dc0970e38f5ad465bb11d275f3c144904235fe446cab5075d5",
+      "size": 9333,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/alhimma-logo.png"
+    },
+    {
+      "path": "assets/html2canvas-C1LBHgtC.js",
+      "sha256": "708c38cda53eb9a089b0f8aa0fd21dab06c0de821e0eef3d580823adf7696c6d",
+      "size": 332720,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/html2canvas-C1LBHgtC.js"
+    },
+    {
+      "path": "assets/index-CN3Aquq1.js",
+      "sha256": "3a02402ea1c7b34c4a9456a655fd60b08e527b251a681b74d5fb965032327fd6",
+      "size": 2195722,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/index-CN3Aquq1.js"
+    },
+    {
+      "path": "assets/index-Dox5WT5-.css",
+      "sha256": "d0c1b074a76363ff511a0ae8de9eef1c4114bb253e8dbbec70c401e9daf0edb9",
+      "size": 50760,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/index-Dox5WT5-.css"
+    },
+    {
+      "path": "assets/index.es-inSPe_C3.js",
+      "sha256": "02b15cf76f2c5f67e65781ae384e3e2c222b9b686bcc9e3bd03ce4def240509f",
+      "size": 347123,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/index.es-inSPe_C3.js"
+    },
+    {
+      "path": "assets/purify.es-DtuFCMB8.js",
+      "sha256": "02d3f0342224778e2fbb465a194c1ad6198df67eaeaf1e0e46803ba4c48b9313",
+      "size": 99501,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/purify.es-DtuFCMB8.js"
+    },
+    {
+      "path": "assets/workbox-window.prod.es5-CzJxx9q2.js",
+      "sha256": "dc2e928358d8f08e68037c71488c6f3c5f430e5d68189700c61d171c61bf404a",
+      "size": 7383,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/workbox-window.prod.es5-CzJxx9q2.js"
+    },
+    {
+      "path": "favicon.png",
+      "sha256": "2ab144eae0f868bb194cc6def8dc81ddca2dce7f0a2bf079d2de8284cdd5ef49",
+      "size": 4641,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/favicon.png"
+    },
+    {
+      "path": "index.html",
+      "sha256": "46bce6d24b4bd41bd1fb30dd7bdd16d1c5d1ebc2238ddd1b2e72b1f5e13c0750",
+      "size": 2240,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/index.html"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "0cea23fcc930afb7f81d324782672db40dd9b67387c31052028966b0642bc4d5",
+      "size": 811,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/manifest.webmanifest"
+    },
+    {
+      "path": "pwa-192x192.png",
+      "sha256": "bf752709e8453a55d38735942bd4301cdfdba6dcbd9ab99a606c69de7f89e7e9",
+      "size": 17465,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/pwa-192x192.png"
+    },
+    {
+      "path": "pwa-512x512.png",
+      "sha256": "e8587e879759dabf3e0d576e5c2f736405bd7762df73674140ff398412d36031",
+      "size": 44185,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/pwa-512x512.png"
+    },
+    {
+      "path": "pwa-maskable-512x512.png",
+      "sha256": "29365e5e6a13d60d1785f11f43793be6cdb91d69b8a1315866f0ef5fd4ad5e14",
+      "size": 44278,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/pwa-maskable-512x512.png"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "5e4d844f69e95044b6ad11bd1fa9a10eda3fe8e4323e56938b5dfe03022341ef",
+      "size": 2541,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/sw.js"
+    },
+    {
+      "path": "workbox-835c8c05.js",
+      "sha256": "09fac2e643b2b4eb60ec4b0a4281c196c5942051e2229aec09fb99df59424315",
+      "size": 21863,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/workbox-835c8c05.js"
+    }
+  ]
+}

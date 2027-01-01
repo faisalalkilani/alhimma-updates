@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minShellVersion": "1.0.0",
   "files": [
     {
@@ -15,28 +15,28 @@
       "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/alhimma-logo.png"
     },
     {
-      "path": "assets/html2canvas-DASh5Szg.js",
-      "sha256": "99923f8d6ff7e13eecf1419e71a8e33aab7fe8b602a7743de72598fdbc97cef8",
+      "path": "assets/html2canvas-BRdrKu_J.js",
+      "sha256": "67c238c49ce650aa8aae4e80d241b2fb54ca074e7c2838ea522ed596f86d8ab3",
       "size": 332720,
-      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/html2canvas-DASh5Szg.js"
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/html2canvas-BRdrKu_J.js"
     },
     {
-      "path": "assets/index-B6Tc4faz.js",
-      "sha256": "0d1599b34bbb93374464ea913f91443611cf3391d4e02de5906b87082412b4da",
-      "size": 2194987,
-      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/index-B6Tc4faz.js"
+      "path": "assets/index-DnMtf-eb.js",
+      "sha256": "0d0f03fa1f6bdbba1dd34914573700ad77210ad4fd7436703ff6a74f008c28c8",
+      "size": 2286019,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/index-DnMtf-eb.js"
     },
     {
-      "path": "assets/index-Dtokc8ze.css",
-      "sha256": "1e8ae69e27b2da6438c1980ea00003ba59682b415e6f41b579a34a97ee15c46c",
-      "size": 51820,
-      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/index-Dtokc8ze.css"
+      "path": "assets/index-K-g1AFvw.css",
+      "sha256": "00815e9bbd1e3d9bea5b342169551bd774b75921dc93f6fe66132eb227d29491",
+      "size": 56769,
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/index-K-g1AFvw.css"
     },
     {
-      "path": "assets/index.es-8ohdxaUK.js",
-      "sha256": "086ac3bbcd8ed9370ebcefbc52665cb773d8cb5b73f8653435eb68d0fd88b0b1",
+      "path": "assets/index.es-DwQHxR0V.js",
+      "sha256": "8ba54d6aeca56b822524272c62e6775da59d8d37c5dfad03a58e9cee32e5c655",
       "size": 347123,
-      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/index.es-8ohdxaUK.js"
+      "url": "https://faisalalkilani.github.io/alhimma-updates/files/assets/index.es-DwQHxR0V.js"
     },
     {
       "path": "assets/purify.es-DtuFCMB8.js",
@@ -58,7 +58,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "746fa3afeb1e569d4e0d1fc592b3c8b47a813c33ef3f935da255545bafc96c2a",
+      "sha256": "ee01e4e1833b2099c504d3c5c1076760eb6a879ab3e0af1ad926ca3c79c306d6",
       "size": 2240,
       "url": "https://faisalalkilani.github.io/alhimma-updates/files/index.html"
     },
@@ -88,7 +88,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "96d7adcab47665bd5d0cad9d472e68ce86e96dc37d63653b25a4f0e899e7934c",
+      "sha256": "667081c385c13ee334d5a1467d544dcecdf9f3fda4d8a51045571be417f9f3bd",
       "size": 2541,
       "url": "https://faisalalkilani.github.io/alhimma-updates/files/sw.js"
     },
